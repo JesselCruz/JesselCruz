@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Jessel Cruz! 👋
 
-<!--
-**JesselCruz/JesselCruz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Full-Stack Developer based in Madrid 🇪🇸
 
-Here are some ideas to get you started:
+- 🎓 **Education:** Associate in Applied Business Management — *Brigham Young University–Idaho*
+- 💻 **Currently Learning:** HTML, CSS, and Full-Stack Web Development on [freeCodeCamp](https://freecodecamp.org)
+- 🎯 **Goal:** Transitioning into a Full-Stack Software/Web Development role
+- 🌍 **Languages:** Spanish (Native), English (C1), French (B2), German (A1)
+- ♟️ **Hobbies:** Solving problems in code and playing strategy games on [Chess.com](https://chess.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack (In Progress)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)

@@ -13,5 +13,6 @@
 ### 🛠️ Tech Stack (In Progress)
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
 ![Git](https://shields.io)
 ![GitHub](https://shields.io)

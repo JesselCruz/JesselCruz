@@ -3,7 +3,7 @@
 ### Aspiring Full-Stack Developer based in Madrid 🇪🇸
 
 - 🎓 **Education:** Associate in Applied Business Management — *Brigham Young University–Idaho*
-- 💻 **Currently Learning:** HTML, CSS, and Full-Stack Web Development on [freeCodeCamp](https://freecodecamp.org)
+- 💻 **Currently Learning:** HTML, CSS, JavaScript, and Full-Stack Web Development on [freeCodeCamp](https://freecodecamp.org)
 - 🎯 **Goal:** Transitioning into a Full-Stack Software/Web Development role
 - 🌍 **Languages:** Spanish (Native), English (C1), French (B2), German (A1)
 - ♟️ **Hobbies:** Solving problems in code and playing strategy games on [Chess.com](https://chess.com)
